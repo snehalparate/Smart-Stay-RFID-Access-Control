@@ -1,0 +1,17 @@
+# Arduino build artifacts
+/build/
+/.cache/
+/*.elf
+/*.hex
+/*.bin
+/*.map
+
+# Local IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep secrets and local configuration out of Git
+secrets.h
+credentials.h
